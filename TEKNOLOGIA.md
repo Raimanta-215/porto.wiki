@@ -1,17 +1,10 @@
 
-
-**Frontend** | React + Vite + TailwindCSS
-
-
-**3D** | React Three Fiber + Drei
-
-
-**Animations** | Framer Motion
-
-
-**Création 3D** | Blender + export en .glb
-
-
-**Déploiement** | Vercel (ou Netlify)
-
+Élément | Technologie
+-- | --
+Frontend UI | React + Tailwind CSS
+3D | Three.js + React Three Fiber
+Animations | Framer Motion
+Markdown / Docs | GitHub Pages ou Wiki
+Versionning | Git + GitHub
+Déploiement | Vercel ou Netlify
 
