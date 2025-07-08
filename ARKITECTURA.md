@@ -13,4 +13,5 @@ Projets réalisés → projets techniques avec images/code
 
 Contact → parchemin magique, ou formulaire animé
 
+CV → version PDF + affichage intégré
 
